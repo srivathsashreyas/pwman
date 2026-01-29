@@ -1,0 +1,5 @@
+# Password storage file (contains sensitive data)
+passwords.json
+
+# Compiled binary
+pwman
